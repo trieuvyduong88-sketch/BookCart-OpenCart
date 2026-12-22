@@ -24,6 +24,28 @@ BookCart-OpenCart/
     └── storage_opencart/              # Thư mục storage (gồm vendor/ và các thư mục rỗng)
 ```
 
+## Sơ đồ thiết kế UML
+
+### 1. Sơ đồ Use Case (Hình 2.1)
+![Sơ đồ Use Case BookCart](uml/BookCart_UseCase.png)
+
+[Tải file nguồn draw.io](uml/BookCart_UseCase.drawio)
+
+### 2. Sơ đồ ERD 14 bảng (Hình 2.2)
+![Sơ đồ ERD BookCart](uml/BookCart_ERD.png)
+
+[Tải file nguồn draw.io](uml/BookCart_ERD.drawio)
+
+### 3. Sơ đồ lớp nghiệp vụ (Hình 2.3)
+![Sơ đồ lớp BookCart](uml/BookCart_Class.png)
+
+[Tải file nguồn draw.io](uml/BookCart_Class.drawio)
+
+### 4. Sơ đồ tuần tự đặt hàng (Hình 2.4)
+![Sơ đồ tuần tự BookCart](uml/BookCart_Sequence.png)
+
+[Tải file nguồn draw.io](uml/BookCart_Sequence.drawio)
+
 ## Hướng dẫn chạy cục bộ bằng XAMPP
 
 1. Sao chép thư mục `source/opencart` vào `C:\xampp\htdocs\opencart`.
