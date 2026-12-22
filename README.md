@@ -18,13 +18,21 @@
 
 ## Cấu trúc kho mã nguồn
 
-| Thư mục / Tệp | Nội dung |
-| :--- | :--- |
-| `bao-cao/Bao_cao_Do_An_BookCart.docx` | Báo cáo đồ án hoàn chỉnh (36 trang, Word) |
-| `database/opencart_db.sql` | Cơ sở dữ liệu MySQL (đã kèm bản cập nhật Việt hóa ngày 22/12/2026, lược bỏ dữ liệu phiên tạm) |
-| `uml/` | 4 sơ đồ thiết kế (`UseCase`, `ERD`, `Class`, `Sequence`), đầy đủ cả `.png` và `.drawio` |
-| `source/opencart/` | Mã nguồn OpenCart 4 đã tùy biến giao diện & Việt hóa |
-| `source/storage_opencart/` | Thư mục `storage` kèm `vendor/` và các thư mục rỗng để chạy trên XAMPP |
+```text
+BookCart-OpenCart/
+├── bao-cao/
+│   └── Bao_cao_Do_An_BookCart.docx    # Báo cáo đồ án (36 trang, Word)
+├── database/
+│   └── opencart_db.sql                # CSDL MySQL (cập nhật 22/12/2026)
+├── uml/                               # 4 sơ đồ (.png + .drawio)
+│   ├── BookCart_UseCase.*             #   Use Case (Hình 2.1)
+│   ├── BookCart_ERD.*                 #   ERD 14 bảng (Hình 2.2)
+│   ├── BookCart_Class.*               #   Lớp nghiệp vụ (Hình 2.3)
+│   └── BookCart_Sequence.*            #   Tuần tự đặt hàng (Hình 2.4)
+└── source/
+    ├── opencart/                      # Mã nguồn OpenCart 4 đã Việt hóa
+    └── storage_opencart/              # Thư mục storage (gồm vendor/)
+```
 
 ## Tải về
 
