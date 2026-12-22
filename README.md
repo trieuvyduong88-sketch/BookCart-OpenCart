@@ -15,6 +15,8 @@
 
 - **Trang chủ cửa hàng:** https://bookcart.gt.tc/
 - **Trang quản trị:** https://bookcart.gt.tc/shopadmin/
+- TK: `admin`
+- MK: `Adsc1234`
 
 ## Cấu trúc kho mã nguồn
 
