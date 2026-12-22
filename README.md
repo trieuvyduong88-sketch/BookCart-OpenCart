@@ -1,6 +1,6 @@
 # BookCart — Cửa hàng Sách và Truyện (OpenCart 4)
 
-- **Đề tài:** Xây dựng website bán sách và truyện tranh **BookCart** trên nền tảng OpenCart 4
+- **Đề tài:** Cửa hàng Sách - Truyện
 - **Nhóm thực hiện:** BOOKCART
 
 ## Truy cập trực tuyến
