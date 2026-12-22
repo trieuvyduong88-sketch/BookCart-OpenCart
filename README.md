@@ -1,61 +1,34 @@
-# Đồ án BookCart — Website bán sách và truyện tranh (OpenCart 4)
+# ĐỒ ÁN XÂY DỰNG HỆ THỐNG CỬA HÀNG SÁCH – TRUYỆN BOOKCART (OPENCART 4)
 
-Repository lưu trữ đầy đủ báo cáo, cơ sở dữ liệu, mã nguồn và các sơ đồ thiết kế UML của đồ án **BookCart** (xây dựng trên nền tảng OpenCart 4, PHP 8, MySQL, Bootstrap 5).
+## 1. Thông tin nhóm thực hiện
 
-- **Website trực tuyến:** https://bookcart.gt.tc/
-- **Trang quản trị:** https://bookcart.gt.tc/shopadmin/
+- **Nhóm:** BOOKCART (Lớp CD CNTT – Khóa K24, Trường Cao đẳng Đồng Tháp)
+- **Giảng viên hướng dẫn:** ThS. Phan Quốc Cường
+- **Nguyễn Thị Thúy Duy** – MSSV: C1220122
+- **Trần Hải Dương** – MSSV: C1240123
+- **Phan Chí Khang** – MSSV: C1240127
+- **Dương Triều Vỹ** – MSSV: C1240143
 
-## Cấu trúc thư mục
+## 2. Thông tin truy cập hệ thống
 
-```text
-BookCart-OpenCart/
-├── bao-cao/
-│   ├── Bao_cao_Do_An_BookCart.docx    # File báo cáo hoàn chỉnh (Word)
-│   └── Bao_cao_Do_An_BookCart.pdf     # Bản xuất PDF để xem nhanh
-├── database/
-│   └── opencart_db.sql                # Cơ sở dữ liệu MySQL (đã kèm bản cập nhật Việt hóa 22/12/2026)
-├── uml/
-│   ├── BookCart_UseCase.png / .drawio     # Sơ đồ Use Case (Hình 2.1)
-│   ├── BookCart_ERD.png / .drawio         # Sơ đồ ERD 14 bảng (Hình 2.2)
-│   ├── BookCart_Class.png / .drawio       # Sơ đồ lớp nghiệp vụ (Hình 2.3)
-│   └── BookCart_Sequence.png / .drawio    # Sơ đồ tuần tự đặt hàng (Hình 2.4)
-└── source/
-    ├── opencart/                      # Mã nguồn OpenCart 4 đã tùy biến & Việt hóa
-    └── storage_opencart/              # Thư mục storage (gồm vendor/ và các thư mục rỗng)
-```
+- **Link website online:** https://bookcart.gt.tc/
+- **Trang quản trị (Admin):** https://bookcart.gt.tc/shopadmin/
+- **Tài khoản Admin / Mật khẩu:** Không công khai trên GitHub *(nhóm gửi riêng cho giảng viên)*.
 
-## Sơ đồ thiết kế UML
+## 3. Danh sách tệp đính kèm
 
-### 1. Sơ đồ Use Case (Hình 2.1)
-![Sơ đồ Use Case BookCart](uml/BookCart_UseCase.png)
+Tải nhanh các tệp đóng gói tại mục **[Releases → `v1.0`](https://github.com/trieuvyduong88-sketch/BookCart-OpenCart/releases/tag/v1.0)** (hoặc duyệt trực tiếp trong các thư mục tương ứng của kho mã nguồn):
 
-[Tải file nguồn draw.io](uml/BookCart_UseCase.drawio)
+- `Bao_cao_Do_An_BookCart.docx` : Báo cáo chi tiết đồ án (36 trang, Word) — thư mục `bao-cao/`.
+- `Bao_cao_Do_An_BookCart.pdf` : Bản xuất PDF của báo cáo để xem nhanh — thư mục `bao-cao/`.
+- `SoDo_UML_BookCart.zip` : Đủ 4 sơ đồ UML (Use Case, ERD 14 bảng, Lớp nghiệp vụ, Tuần tự đặt hàng) gồm cả `.png` và file gốc `.drawio` — thư mục `uml/`.
+- `Source_Opencart_BookCart.zip` : Toàn bộ mã nguồn website OpenCart 4 đã tùy biến, Việt hóa và thư mục `storage_opencart/vendor/` — thư mục `source/`.
+- `Database_BookCart.sql.zip` : Tệp cơ sở dữ liệu MySQL (`opencart_db.sql`, đã kèm bản cập nhật Việt hóa ngày 22/12/2026 và lược bỏ dữ liệu phiên tạm) — thư mục `database/`.
 
-### 2. Sơ đồ ERD 14 bảng (Hình 2.2)
-![Sơ đồ ERD BookCart](uml/BookCart_ERD.png)
+## 4. Hướng dẫn chạy cục bộ bằng XAMPP
 
-[Tải file nguồn draw.io](uml/BookCart_ERD.drawio)
-
-### 3. Sơ đồ lớp nghiệp vụ (Hình 2.3)
-![Sơ đồ lớp BookCart](uml/BookCart_Class.png)
-
-[Tải file nguồn draw.io](uml/BookCart_Class.drawio)
-
-### 4. Sơ đồ tuần tự đặt hàng (Hình 2.4)
-![Sơ đồ tuần tự BookCart](uml/BookCart_Sequence.png)
-
-[Tải file nguồn draw.io](uml/BookCart_Sequence.drawio)
-
-## Hướng dẫn chạy cục bộ bằng XAMPP
-
-1. Sao chép thư mục `source/opencart` vào `C:\xampp\htdocs\opencart`.
-2. Sao chép thư mục `source/storage_opencart` vào `C:\xampp\storage_opencart`.
-3. Mở XAMPP Control Panel, khởi động **Apache** và **MySQL**.
-4. Mở `http://localhost/phpmyadmin`, tạo cơ sở dữ liệu mới tên `opencart_db` (collation `utf8mb4_general_ci`) và nhập file `database/opencart_db.sql`.
-5. Kiểm tra lại cấu hình kết nối cục bộ trong `opencart/config.php` và `opencart/shopadmin/config.php` nếu khác thư mục hoặc mật khẩu MySQL mặc định (`root`, mật khẩu rỗng).
-6. Truy cập website tại `http://localhost/opencart/`.
-
-## Ghi chú bảo mật
-
-- Repository **không** chứa tệp mật khẩu đăng nhập hosting hay tài khoản quản trị dạng văn bản thuần.
-- Dữ liệu phiên tạm (`oc_session`, `oc_user_login`, `oc_cart`) và bộ nhớ đệm runtime đã được lược bỏ trước khi đẩy lên GitHub.
+1. Giải nén `Source_Opencart_BookCart.zip`, chép `opencart/` vào `C:\xampp\htdocs\opencart` và `storage_opencart/` vào `C:\xampp\storage_opencart`.
+2. Khởi động **Apache** và **MySQL** trong XAMPP Control Panel.
+3. Mở `http://localhost/phpmyadmin`, tạo cơ sở dữ liệu `opencart_db` (`utf8mb4_general_ci`) và nhập tệp `opencart_db.sql` từ `Database_BookCart.sql.zip`.
+4. Kiểm tra lại cấu hình kết nối cục bộ trong `opencart/config.php` và `opencart/shopadmin/config.php` nếu khác mặc định (`root`, mật khẩu rỗng).
+5. Truy cập website tại `http://localhost/opencart/`.
