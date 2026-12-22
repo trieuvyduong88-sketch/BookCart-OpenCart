@@ -14,7 +14,7 @@
 ## Truy cập trực tuyến
 
 - **Trang chủ cửa hàng:** https://bookcart.gt.tc/
-- **Trang quản trị:** https://bookcart.gt.tc/shopadmin/ *(tài khoản đăng nhập gửi riêng cho giảng viên, không công khai trên GitHub)*
+- **Trang quản trị:** https://bookcart.gt.tc/shopadmin/
 
 ## Cấu trúc kho mã nguồn
 
