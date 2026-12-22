@@ -1,15 +1,7 @@
-# BookCart — Website bán sách và truyện tranh (OpenCart 4)
+# BookCart — Cửa hàng Sách và Truyện (OpenCart 4)
 
-Đồ án môn học **Xây dựng Hệ thống Thương mại Điện tử** — Trường Cao đẳng Đồng Tháp (Lớp **CD CNTT**, Khóa **K24**).
-
-## Thông tin thực hiện
-
-- **Giảng viên hướng dẫn:** ThS. Phan Quốc Cường
-- **Nhóm:** BOOKCART
-  - Nguyễn Thị Thúy Duy – MSSV: `C1220122`
-  - Trần Hải Dương – MSSV: `C1240123`
-  - Phan Chí Khang – MSSV: `C1240127`
-  - Dương Triều Vỹ – MSSV: `C1240143`
+- **Đề tài:** Xây dựng website bán sách và truyện tranh **BookCart** trên nền tảng OpenCart 4
+- **Nhóm thực hiện:** BOOKCART (Lớp **CD CNTT – Khóa K24**, Trường Cao đẳng Đồng Tháp)
 
 ## Truy cập trực tuyến
 
