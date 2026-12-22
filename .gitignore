@@ -1,0 +1,19 @@
+# Runtime OpenCart files
+source/storage_opencart/cache/*
+!source/storage_opencart/cache/.gitkeep
+source/storage_opencart/logs/*
+!source/storage_opencart/logs/.gitkeep
+source/storage_opencart/session/*
+!source/storage_opencart/session/.gitkeep
+source/storage_opencart/upload/*
+!source/storage_opencart/upload/.gitkeep
+source/storage_opencart/backup/*
+!source/storage_opencart/backup/.gitkeep
+source/storage_opencart/download/*
+!source/storage_opencart/download/.gitkeep
+
+# OS / Editor junk
+Thumbs.db
+.DS_Store
+desktop.ini
+*.log

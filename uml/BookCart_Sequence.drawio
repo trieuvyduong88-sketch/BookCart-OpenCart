@@ -1,0 +1,162 @@
+<mxfile host="app.diagrams.net" modified="2026-12-09T10:30:00.000Z" agent="Antigravity" version="24.0.0" type="device">
+  <diagram id="bookcart-sequence-v2" name="Sequence Diagram - BookCart">
+    <mxGraphModel dx="1420" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1420" pageHeight="1120" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Lifelines (drawn behind activation bars) -->
+        <mxCell id="ll_cust" value="" style="endArrow=none;dashed=1;dashPattern=4 4;html=0;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="105" y="122" as="sourcePoint" /><mxPoint x="105" y="1085" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="ll_home" value="" style="endArrow=none;dashed=1;dashPattern=4 4;html=0;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="285" y="84" as="sourcePoint" /><mxPoint x="285" y="1085" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="ll_cat" value="" style="endArrow=none;dashed=1;dashPattern=4 4;html=0;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="470" y="84" as="sourcePoint" /><mxPoint x="470" y="1085" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="ll_cart" value="" style="endArrow=none;dashed=1;dashPattern=4 4;html=0;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="650" y="84" as="sourcePoint" /><mxPoint x="650" y="1085" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="ll_login" value="" style="endArrow=none;dashed=1;dashPattern=4 4;html=0;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="830" y="84" as="sourcePoint" /><mxPoint x="830" y="1085" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="ll_pay" value="" style="endArrow=none;dashed=1;dashPattern=4 4;html=0;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="1025" y="84" as="sourcePoint" /><mxPoint x="1025" y="1085" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="ll_ord" value="" style="endArrow=none;dashed=1;dashPattern=4 4;html=0;rounded=0;strokeColor=#000000;strokeWidth=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="1230" y="84" as="sourcePoint" /><mxPoint x="1230" y="1085" as="targetPoint" /></mxGeometry>
+        </mxCell>
+
+        <!-- Optional login steps (without opt outer frame) -->
+
+        <!-- Lifeline Headers (no bold) -->
+        <mxCell id="hd_cust" value="Khách hàng /&#xa;Khách vãng lai" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=0;outlineConnect=0;fontFamily=Arial;fontSize=11.5;fontStyle=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="87" y="28" width="36" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="hd_home" value=":Trang chủ BookCart" style="rounded=0;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=12;fontStyle=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="215" y="42" width="140" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="hd_cat" value=":Danh mục &amp; Sách" style="rounded=0;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=12;fontStyle=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="400" y="42" width="140" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="hd_cart" value=":Giỏ hàng" style="rounded=0;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=12;fontStyle=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="585" y="42" width="130" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="hd_login" value=":Trang đăng nhập" style="rounded=0;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=12;fontStyle=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="760" y="42" width="140" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="hd_pay" value=":Trang thanh toán" style="rounded=0;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=12;fontStyle=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="955" y="42" width="140" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="hd_ord" value=":Hệ thống đơn hàng" style="rounded=0;whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=12;fontStyle=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="1155" y="42" width="150" height="42" as="geometry" />
+        </mxCell>
+
+        <!-- Activation Bars (solid white fill over dashed lifelines) -->
+        <mxCell id="act_cust" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="99" y="140" width="12" height="920" as="geometry" />
+        </mxCell>
+        <mxCell id="act_home" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="279" y="146" width="12" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="act_cat" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="464" y="186" width="12" height="136" as="geometry" />
+        </mxCell>
+        <mxCell id="act_cart1" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="644" y="308" width="12" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="act_cart2" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="644" y="990" width="12" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="act_login" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="824" y="486" width="12" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="act_pay" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="1019" y="424" width="12" height="482" as="geometry" />
+        </mxCell>
+        <mxCell id="act_ord" value="" style="rounded=0;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="1224" y="892" width="12" height="164" as="geometry" />
+        </mxCell>
+
+        <!-- Messages -->
+        <mxCell id="m1" value="1. Truy cập trang chủ" style="endArrow=block;endFill=1;html=0;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#000000;verticalAlign=bottom;spacingBottom=4;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="111" y="152" as="sourcePoint" /><mxPoint x="279" y="152" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="m2" value="2. Mở danh mục / Tìm kiếm sách" style="endArrow=block;endFill=1;html=0;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#000000;verticalAlign=bottom;spacingBottom=4;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="291" y="192" as="sourcePoint" /><mxPoint x="464" y="192" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="m3" value="3. Lọc theo NXB / Xem chi tiết sách" style="endArrow=block;endFill=1;html=0;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#000000;verticalAlign=bottom;spacingBottom=4;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="111" y="236" as="sourcePoint" /><mxPoint x="464" y="236" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="m4" value="4. Trả thông tin &amp; giá bán sách (VNĐ)" style="endArrow=open;dashed=1;html=0;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#000000;verticalAlign=bottom;spacingBottom=4;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="464" y="276" as="sourcePoint" /><mxPoint x="111" y="276" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="m5" value="5. Thêm sách vào giỏ" style="endArrow=block;endFill=1;html=0;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#000000;verticalAlign=bottom;spacingBottom=4;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="476" y="314" as="sourcePoint" /><mxPoint x="644" y="314" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="m6" value="6. Kiểm tra giỏ &amp; cập nhật số lượng" style="endArrow=block;endFill=1;html=0;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#000000;verticalAlign=bottom;spacingBottom=4;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="111" y="356" as="sourcePoint" /><mxPoint x="644" y="356" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="m7" value="7. Hiển thị danh sách &amp; tạm tính" style="endArrow=open;dashed=1;html=0;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#000000;verticalAlign=bottom;spacingBottom=4;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="644" y="396" as="sourcePoint" /><mxPoint x="111" y="396" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="m8" value="8. Mở trang thanh toán (Checkout)" style="endArrow=block;endFill=1;html=0;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#000000;verticalAlign=bottom;spacingBottom=4;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="656" y="430" as="sourcePoint" /><mxPoint x="1019" y="430" as="targetPoint" /></mxGeometry>
+        </mxCell>
+
+        <!-- Optional login messages -->
+        <mxCell id="m9" value="9. [Nếu đăng nhập] Gửi email &amp; mật khẩu" style="endArrow=block;endFill=1;html=0;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#000000;verticalAlign=bottom;spacingBottom=4;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="111" y="496" as="sourcePoint" /><mxPoint x="824" y="496" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="m10" value="10. Xác thực tài khoản" style="endArrow=block;endFill=1;html=0;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="866" y="514" /><mxPoint x="866" y="546" /></Array>
+            <mxPoint x="836" y="514" as="sourcePoint" /><mxPoint x="836" y="546" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m11" value="11. Xác nhận đăng nhập &amp; tải địa chỉ lưu sẵn" style="endArrow=open;dashed=1;html=0;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#000000;verticalAlign=bottom;spacingBottom=4;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="824" y="578" as="sourcePoint" /><mxPoint x="111" y="578" as="targetPoint" /></mxGeometry>
+        </mxCell>
+
+        <!-- Checkout steps -->
+        <mxCell id="m12" value="12. Nhập thông tin khách &amp; địa chỉ giao hàng" style="endArrow=block;endFill=1;html=0;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#000000;verticalAlign=bottom;spacingBottom=4;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="111" y="634" as="sourcePoint" /><mxPoint x="1019" y="634" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="m13" value="13. Hiển thị tùy chọn vận chuyển &amp; thanh toán" style="endArrow=open;dashed=1;html=0;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#000000;verticalAlign=bottom;spacingBottom=4;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="1019" y="674" as="sourcePoint" /><mxPoint x="111" y="674" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="m14" value="14. Chọn phương thức vận chuyển (Nhanh 30.000đ / Tại cửa hàng 0đ)" style="endArrow=block;endFill=1;html=0;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#000000;verticalAlign=bottom;spacingBottom=4;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="111" y="716" as="sourcePoint" /><mxPoint x="1019" y="716" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="m15" value="15. Cộng phí ship &amp;&#xa;cập nhật Tổng tiền" style="endArrow=block;endFill=1;html=0;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="1062" y="736" /><mxPoint x="1062" y="772" /></Array>
+            <mxPoint x="1031" y="736" as="sourcePoint" /><mxPoint x="1031" y="772" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m16" value="16. Chọn phương thức thanh toán (COD / Chuyển khoản ngân hàng)" style="endArrow=block;endFill=1;html=0;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#000000;verticalAlign=bottom;spacingBottom=4;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="111" y="814" as="sourcePoint" /><mxPoint x="1019" y="814" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="m17" value="17. Xác nhận đặt hàng" style="endArrow=block;endFill=1;html=0;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#000000;verticalAlign=bottom;spacingBottom=4;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="111" y="856" as="sourcePoint" /><mxPoint x="1019" y="856" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="m18" value="18. Gửi dữ liệu đơn hàng" style="endArrow=block;endFill=1;html=0;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#000000;verticalAlign=bottom;spacingBottom=4;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="1031" y="898" as="sourcePoint" /><mxPoint x="1224" y="898" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="m19" value="19. Lưu đơn hàng &amp; trừ tồn kho" style="endArrow=block;endFill=1;html=0;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#000000;align=left;verticalAlign=middle;spacingLeft=6;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="1268" y="920" /><mxPoint x="1268" y="954" /></Array>
+            <mxPoint x="1236" y="920" as="sourcePoint" /><mxPoint x="1236" y="954" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m20" value="20. Làm trống giỏ hàng" style="endArrow=block;endFill=1;html=0;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#000000;verticalAlign=bottom;spacingBottom=4;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="1224" y="996" as="sourcePoint" /><mxPoint x="656" y="996" as="targetPoint" /></mxGeometry>
+        </mxCell>
+        <mxCell id="m21" value="21. Thông báo đặt hàng thành công &amp; mã đơn hàng" style="endArrow=open;dashed=1;html=0;rounded=0;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=11;fontColor=#000000;verticalAlign=bottom;spacingBottom=4;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry"><mxPoint x="1224" y="1044" as="sourcePoint" /><mxPoint x="111" y="1044" as="targetPoint" /></mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
