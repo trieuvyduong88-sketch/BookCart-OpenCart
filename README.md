@@ -15,7 +15,7 @@
 ```text
 BookCart-OpenCart/
 ├── bao-cao/
-│   └── Bao_cao_Do_An_BookCart.docx    # Báo cáo đồ án (36 trang, Word)
+│   └── Bao_cao_Do_An_BookCart.docx    # Báo cáo đồ án (37 trang, Word)
 ├── database/
 │   └── opencart_db.sql                # CSDL MySQL (cập nhật 22/12/2026)
 ├── uml/                               # 4 sơ đồ (.png + .drawio)
